@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.UD3" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#152A1D</item>
+        <item name="colorPrimaryVariant">#0D1A12</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E6945A</item>
+        <item name="colorSecondaryVariant">#C9773F</item>
+        <item name="colorOnSecondary">#152A1D</item>
+    </style>
+</resources>

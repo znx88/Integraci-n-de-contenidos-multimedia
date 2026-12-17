@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">P2 Reproductor</string>
+    <string name="estado">Estado: %1$s</string>
+    <string name="tiempo_inicial">0:00 / 0:00</string>
+    <string name="play">Play</string>
+    <string name="pausa">Pausa</string>
+    <string name="pista_buena">Cargar pista buena</string>
+    <string name="pista_rota">Cargar pista rota</string>
+    <string name="no_disponible">No disponible en estado %1$s</string>
+    <string name="error_pista">No se puede reproducir la pista: archivo dañado o formato no admitido</string>
+    <string name="desc_disco">Disco que gira mientras suena la música</string>
+    <string name="desc_progreso">Progreso de la pista</string>
+</resources>

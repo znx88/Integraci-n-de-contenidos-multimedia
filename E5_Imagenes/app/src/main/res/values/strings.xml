@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">P5 Imágenes</string>
+    <string name="info">%1$d x %2$d px · %3$d KB en memoria</string>
+    <string name="original">Original</string>
+    <string name="gris">Gris</string>
+    <string name="sepia">Sepia</string>
+    <string name="invertir">Invertir</string>
+    <string name="rotar">Rotar 90°</string>
+    <string name="elegir">Elegir foto</string>
+    <string name="exportar">Exportar 3 formatos</string>
+    <string name="desc_imagen">Imagen que se está editando</string>
+</resources>

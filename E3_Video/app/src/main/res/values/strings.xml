@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">P3 Vídeo</string>
+    <string name="estado">Estado: %1$s</string>
+    <string name="error">Error: %1$s</string>
+    <string name="local">Vídeo local</string>
+    <string name="red">Vídeo en red</string>
+</resources>
